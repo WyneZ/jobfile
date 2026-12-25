@@ -1,0 +1,9 @@
+{
+  "name": "jobfile",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist/jobfile/browser",
+    // Lets /applications/123 load directly instead of showing a 404.
+    "not_found_handling": "single-page-application"
+  }
+}

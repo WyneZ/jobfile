@@ -1,0 +1,11 @@
+# PostgreSQL for local development: docker compose up -d
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: jobfile
+    ports: ['127.0.0.1:5432:5432']
+    volumes: ['data:/var/lib/postgresql/data']
+volumes:
+  data:
