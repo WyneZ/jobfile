@@ -13,7 +13,7 @@ import { SessionStore } from '../core/session';
   template: `
     <div class="page-head">
       <h1>Applications</h1>
-      @if (!session.readOnly()) { <a class="button" routerLink="/applications/new">Add application</a> }
+      @if (!session.readOnly() && counts()?.total !== 0) { <a class="button" routerLink="/applications/new">Add application</a> }
     </div>
 
     @if (counts(); as c) {
